@@ -1,0 +1,22 @@
+{
+    "name": "Throwable Snowballs Installer",
+    "id": "dev.terrorized.SnowballListing",
+    "url": "https://iterrorized.github.io/Throwable-Snowballs-Installer/index.json",
+    "author": {
+        "email": "xterrorized@outlook.com",
+        "name": "Terrorized",
+        "url": "https://terrorized.dev"
+    },
+    "description": "Throwable snowballs for your avatar. Fist to spawn, open hand to throw.",
+    "infoLink": {
+        "url": "https://terrorized.dev",
+        "text": "Website"
+    },
+    "bannerUrl": "banner.png",
+    "githubRepos": [
+        "iTerrorized/dev.terrorized.drm",
+        "iTerrorized/dev.terrorized.throwablesnowballs"
+    ],
+    "packages": [],
+    "lastUpdated": "2026-11-21"
+}
