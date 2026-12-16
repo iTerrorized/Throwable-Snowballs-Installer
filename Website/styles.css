@@ -1,14 +1,5 @@
 :root {
-  color-scheme: dark;
-  --bg: #16191d;
-  --card: #1f2328;
-  --border: #30363d;
-  --text: #e6e8eb;
-  --muted: #9aa1a9;
-  --link: #79b8ff;
-  --accent: #3d7bd9;
-  --accent-hover: #4a88e6;
-  --field: #14171a;
+  color-scheme: light dark;
 }
 
 * {
@@ -20,140 +11,219 @@
 body {
   min-height: 100vh;
   display: flex;
+  align-items: center;
   justify-content: center;
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-  font-size: 15px;
-  line-height: 1.5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
 }
 
-a {
-  color: var(--link);
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #16191d;
+  z-index: -2;
 }
 
 .page {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 3rem 1rem;
   width: 100%;
-  max-width: 540px;
-  padding: 48px 16px;
+  max-width: 560px;
 }
 
+/* Cards */
 .card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 24px;
+  background: rgba(30, 30, 30, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
 }
 
-h1 {
-  font-size: 1.75rem;
-  font-weight: 600;
-  margin-bottom: 4px;
+/* Title Card */
+.title-card {
+  text-align: center;
 }
 
-h2 {
-  font-size: 1.1rem;
-  font-weight: 600;
-  margin-bottom: 12px;
+.title-card h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #fff;
 }
 
-.title-card .subtitle {
-  color: var(--muted);
+.subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.75rem;
 }
 
-.title-card .support-link {
-  color: var(--muted);
+.subtitle a {
+  color: #7eb8ff;
+  text-decoration: none;
+}
+
+.subtitle a:hover {
+  text-decoration: underline;
+}
+
+.support-link {
   font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
 }
 
-ol {
-  padding-left: 1.25rem;
+.support-link a {
+  color: #7eb8ff;
+  text-decoration: none;
 }
 
-li {
-  margin-bottom: 6px;
-  color: var(--text);
+.support-link a:hover {
+  text-decoration: underline;
 }
 
-li:last-child {
-  margin-bottom: 0;
+/* Instructions Card */
+.instructions-card h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
 }
 
-/* Install */
+.instructions-card ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.instructions-card li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.full-docs-link {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.full-docs-link a {
+  color: #7eb8ff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.full-docs-link a:hover {
+  text-decoration: underline;
+}
+
+/* VCC Card */
+.vcc-card {
+  text-align: center;
+}
+
+.vcc-card h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
 .vcc-url-row {
   display: flex;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
 }
 
 .vcc-url-field {
   flex: 1;
   min-width: 0;
-  height: 38px;
+  height: 36px;
   padding: 0 10px;
-  background: var(--field);
-  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 6px;
-  color: var(--text);
-  font-family: Consolas, 'Cascadia Mono', monospace;
+  color: #fff;
+  font-family: Consolas, monospace;
   font-size: 0.85rem;
 }
 
-.vcc-url-field:focus {
-  outline: 2px solid var(--accent);
-  outline-offset: -1px;
-}
-
-.btn {
-  height: 38px;
+.copy-btn,
+.add-to-vcc-btn {
+  height: 36px;
   padding: 0 16px;
-  background: #2b3137;
-  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 6px;
-  color: var(--text);
+  color: #fff;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.15s;
 }
 
-.btn:hover {
-  background: #343b42;
+.copy-btn {
+  flex-shrink: 0;
 }
 
-.btn:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+.copy-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
 }
 
-.btn-primary {
+.add-to-vcc-btn {
   width: 100%;
-  height: 42px;
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+  height: 40px;
+  font-size: 1rem;
+  background: #3d7bd9;
+  border-color: #3d7bd9;
 }
 
-.btn-primary:hover {
-  background: var(--accent-hover);
+.add-to-vcc-btn:hover {
+  background: #4a88e6;
 }
 
-.drm-note {
-  color: var(--muted);
-  font-size: 0.85rem;
+/* DRM Notice Card */
+.drm-card {
   text-align: center;
-  padding: 0 8px;
+  padding: 1.25rem 2rem;
 }
 
-.drm-note strong {
-  color: var(--text);
-  font-weight: 600;
+.drm-card p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.5;
+}
+
+.drm-card a {
+  color: #7eb8ff;
+  text-decoration: none;
+}
+
+.drm-card a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .page {
+    padding: 2rem 0.75rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .title-card h1 {
+    font-size: 1.6rem;
+  }
+
+  .vcc-url-row {
+    flex-direction: column;
+  }
 }

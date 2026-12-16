@@ -7,9 +7,11 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="page">
+  <div class="background"></div>
+  <div class="page">
 
-    <header class="card title-card">
+    <!-- Title Card -->
+    <div class="card title-card">
       <h1>Throwable Snowballs</h1>
       <p class="subtitle">
         Made by <a href="https://terrorized.dev" target="_blank">Terrorized</a>
@@ -17,35 +19,40 @@
       <p class="support-link">
         Need help? <a href="https://discord.terrorized.dev" target="_blank">Open a ticket.</a>
       </p>
-    </header>
+    </div>
 
-    <section class="card">
-      <h2>Install</h2>
-      <div class="vcc-url-row">
-        <input type="text" id="vccUrlField" class="vcc-url-field" readonly value="{{ listingInfo.Url }}" aria-label="Listing URL">
-        <button type="button" class="btn" id="vccUrlFieldCopy">Copy</button>
-      </div>
-      <button type="button" class="btn btn-primary" id="vccAddRepoButton">Add to VCC</button>
-    </section>
-
-    <section class="card">
+    <!-- Instructions Card -->
+    <div class="card instructions-card">
       <h2>Getting Started</h2>
       <ol>
-        <li>Click <strong>Add to VCC</strong> above.</li>
+        <li>Click <strong>Add to VCC</strong> below.</li>
         <li>In VCC, add <strong>Throwable Snowballs</strong> to your avatar project.</li>
-        <li>In Unity, top menu &gt; Terrorized &gt; Installers &gt; Throwable Snowballs Installer.</li>
+        <li>In Unity, top menu > Terrorized > Installers > Throwable Snowballs Installer.</li>
         <li>Enter your license key and click <strong>Verify</strong>.</li>
         <li>Pick your settings, hit <strong>Start Setup</strong>, place the snowballs, then <strong>Finish Setup</strong>.</li>
       </ol>
-    </section>
+    </div>
 
-    <footer class="drm-note">
-      This product uses <strong>Terrorized's DRM Licensing System</strong>.
-      By verifying a license, you agree to the
-      <a href="https://drm.terrorized.dev/privacy" target="_blank">Privacy Policy</a>.
-    </footer>
+    <!-- Add to VCC Card -->
+    <div class="card vcc-card">
+      <h2>Install</h2>
+      <div class="vcc-url-row">
+        <input type="text" id="vccUrlField" class="vcc-url-field" readonly value="{{ listingInfo.Url }}" aria-label="Listing URL">
+        <button type="button" class="copy-btn" id="vccUrlFieldCopy">Copy</button>
+      </div>
+      <button type="button" class="add-to-vcc-btn" id="vccAddRepoButton">Add to VCC</button>
+    </div>
 
-  </main>
-  <script src="app.js"></script>
+    <!-- DRM Notice Card -->
+    <div class="card drm-card">
+      <p>
+        This product uses <strong>Terrorized's DRM Licensing System</strong>.
+        By verifying a license, you agree to the
+        <a href="https://drm.terrorized.dev/privacy" target="_blank">Privacy Policy</a>.
+      </p>
+    </div>
+
+  </div>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
